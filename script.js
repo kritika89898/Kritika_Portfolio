@@ -147,7 +147,7 @@ const COMMANDS = {
     ['', 'Full-stack + systems. Ships on free tiers, cares about edge cases.'],
   ],
   projects: () => [
-    ['ok', 'examforge     AI exam-prep portal, 76 papers, ₹0 hosting'],
+    ['ok', 'examforge     AI exam-prep portal, 389 paper entries, ₹0 hosting'],
     ['ok', 'protools      directory of 100 verified tools, Cloudflare Workers'],
     ['ok', 'colorwars     chain-reaction strategy game, vs CPU or friend'],
     ['', 'fakenews      TF-IDF + logistic regression, 97.9% accuracy'],
